@@ -54,6 +54,8 @@ The tools below helped me: (1) stop fighting with Word templates, (2) write cove
 
 **[Resume Worded](https://resumeworded.com/)** - Gives instant feedback on content and formatting. Free tier is limited but good for quick checks before submitting.
 
+**[ResumeAI](https://withresumeai.com/)** - Free ATS resume checker (3 checks/day anonymous, 10/day with a free account). Also publishes State of ATS 2026 (738 employers, 704 portal-verified).
+
 **[TopResume](https://www.topresume.com/resume-review)** - You get one free review from an actual recruiter. Worth doing once to catch obvious issues you're blind to.
 
 **[JobFit (Resume Roast)](https://github.com/andrwspt/jobfit)** - Free, 100% offline resume gap checker. Paste your resume + job description, get a match score and missing keywords. No server, no tracking, no account. MIT licensed. 
